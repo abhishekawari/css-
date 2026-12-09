@@ -1,0 +1,53 @@
+/* Basic CSS Setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Main Image Section */
+.image-section {
+    width: 50vw;
+    height: 80vh;
+    margin: 10vh auto;
+    padding: 3vh 2vw;
+    text-align: center;
+    border: 2px solid #333;
+    background-color: white;
+}
+
+/* Image Styling */
+.image-container {
+    width: 70%;
+    height: 38vh;
+    margin: 8vh auto 2vh;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Button Styling */
+.view-button {
+    padding: 12px 35px;
+    margin-top: 1vh;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #ff9800, #00c853);
+    color: white;
+    font-size: 1.2vw;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.view-button:hover {
+    background: linear-gradient(90deg, #00c853, #ff9800);
+}
